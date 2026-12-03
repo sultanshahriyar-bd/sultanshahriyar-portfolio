@@ -1330,3 +1330,18 @@ footer>a:last-child{letter-spacing:1px}
     pointer-events: none;
   }
 }
+
+
+/* Restore the original gold-gradient swipe cue; lift it slightly so ticker text remains readable. */
+@media (max-width: 600px) {
+  section.ticker {
+    padding-right: 66px !important;
+    padding-bottom: 0 !important;
+  }
+  section.ticker::after {
+    margin-left: -58px !important;
+    align-self: flex-start !important;
+    height: 18px !important;
+    transform: translateY(-4px);
+  }
+}

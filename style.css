@@ -1382,3 +1382,14 @@ footer>a:last-child{letter-spacing:1px}
     background: transparent !important;
   }
 }
+
+
+/* Desktop hero portrait: straighten the frame and its side label. */
+@media (min-width: 801px) {
+  .portrait-frame {
+    transform: rotate(0deg) !important;
+  }
+  .vertical-label {
+    transform: rotate(0deg) !important;
+  }
+}

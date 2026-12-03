@@ -1603,3 +1603,26 @@ footer>a:last-child{letter-spacing:1px}
   outline: 2px solid var(--gold);
   outline-offset: -4px;
 }
+
+
+/* Mobile: keep the mouse cue on one side, with SCROLL beside it. */
+@media (max-width: 800px) {
+  .scroll-cue {
+    min-height: 58px !important;
+    padding: 10px 20px 10px 24px !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+  }
+  .scroll-mouse {
+    width: 24px !important;
+    height: 38px !important;
+    flex: 0 0 auto !important;
+    padding-top: 6px !important;
+  }
+  .scroll-cue-text {
+    font-size: 9px !important;
+    letter-spacing: 1.8px !important;
+  }
+}

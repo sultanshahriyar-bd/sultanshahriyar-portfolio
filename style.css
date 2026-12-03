@@ -1292,3 +1292,40 @@ footer>a:last-child{letter-spacing:1px}
   .topbar nav { gap: 4px !important; }
   .topbar nav a { font-size: 6.2px !important; }
 }
+
+
+/* Mobile ticker swipe cue: make the horizontal continuation obvious. */
+@media (max-width: 600px) {
+  section.ticker {
+    position: relative;
+    padding-right: 66px !important;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    touch-action: pan-x;
+  }
+  section.ticker > span,
+  section.ticker > i {
+    scroll-snap-align: start;
+  }
+  section.ticker::after {
+    content: "SWIPE →";
+    position: sticky;
+    right: 0;
+    z-index: 2;
+    flex: 0 0 58px;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -58px;
+    padding-left: 7px;
+    background: linear-gradient(90deg, rgba(201,164,95,0), var(--gold) 25%);
+    color: var(--navy);
+    font-size: 7px;
+    font-weight: 800;
+    letter-spacing: .45px;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+}

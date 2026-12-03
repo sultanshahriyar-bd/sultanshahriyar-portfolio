@@ -1070,3 +1070,15 @@ footer>a:last-child{letter-spacing:1px}
     font-size: 5.5px !important;
   }
 }
+
+
+/* Align the compact mobile action buttons to the left and separate them from the facts rule. */
+@media (max-width: 600px) {
+  .hero-actions {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+  }
+  .quick-facts {
+    margin-top: 8px !important;
+  }
+}

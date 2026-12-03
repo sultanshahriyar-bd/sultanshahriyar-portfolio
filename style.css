@@ -1921,3 +1921,17 @@ footer>a:last-child{letter-spacing:1px}
     font-size: 11.5px !important;
   }
 }
+
+
+/* Center the Explore More cue within the profile heading and lift it slightly. */
+.about .section-heading .explore-cue {
+  width: 100% !important;
+  align-items: center !important;
+  transform: translateY(-6px) !important;
+}
+.about .section-heading .explore-cue-heading {
+  justify-content: center !important;
+}
+.about .section-heading .explore-chevron {
+  align-self: center !important;
+}

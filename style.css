@@ -1771,3 +1771,19 @@ footer>a:last-child{letter-spacing:1px}
     margin-top: 1px !important;
   }
 }
+
+
+/* Make EXPLORE MORE text slightly larger and dark navy; keep its symbols gold. */
+.explore-cue-heading {
+  font-size: clamp(8px, .95vw, 10px) !important;
+  color: var(--navy) !important;
+}
+.explore-chevron,
+.explore-rule {
+  color: var(--gold) !important;
+}
+@media (max-width: 600px) {
+  .explore-cue-heading {
+    font-size: 7px !important;
+  }
+}

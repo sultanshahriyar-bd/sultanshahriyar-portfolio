@@ -2016,3 +2016,11 @@ footer>a:last-child{letter-spacing:1px}
     justify-content: center !important;
   }
 }
+
+
+/* Desktop: add a little breathing room below the top edge for Explore More. */
+@media (min-width: 801px) {
+  .about .section-heading .explore-cue {
+    top: 0.2in !important;
+  }
+}

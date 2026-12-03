@@ -1544,3 +1544,62 @@ footer>a:last-child{letter-spacing:1px}
 @media (prefers-reduced-motion: reduce) {
   .scroll-wheel { animation: none; }
 }
+
+
+/* Place the stationary, clickable mouse cue in the light section below the expertise ticker. */
+.scroll-cue {
+  min-height: 66px !important;
+  padding: 14px 0 18px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  background: var(--paper) !important;
+  color: var(--gold) !important;
+  cursor: pointer;
+}
+.scroll-mouse {
+  width: 23px !important;
+  height: 36px !important;
+  border: 2px solid var(--gold) !important;
+  border-radius: 13px !important;
+  padding-top: 6px !important;
+}
+.scroll-wheel {
+  width: 3px !important;
+  height: 7px !important;
+  background: var(--gold) !important;
+  animation: none !important;
+}
+.scroll-cue-text {
+  color: var(--ink) !important;
+  font-size: 8px !important;
+  letter-spacing: 1.6px !important;
+}
+@media (max-width: 800px) {
+  .scroll-cue {
+    display: flex !important;
+    min-height: 78px !important;
+    padding: 16px 0 20px !important;
+    gap: 6px !important;
+  }
+  .scroll-mouse {
+    width: 27px !important;
+    height: 43px !important;
+    border-width: 2px !important;
+    border-radius: 15px !important;
+    padding-top: 7px !important;
+  }
+  .scroll-wheel {
+    width: 3px !important;
+    height: 8px !important;
+  }
+  .scroll-cue-text {
+    font-size: 9px !important;
+  }
+}
+.scroll-cue:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -4px;
+}

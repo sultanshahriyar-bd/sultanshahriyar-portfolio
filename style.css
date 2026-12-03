@@ -1990,3 +1990,29 @@ footer>a:last-child{letter-spacing:1px}
     justify-content: center !important;
   }
 }
+
+
+/* Desktop: center Explore More without changing the grid or moving either column. */
+@media (min-width: 801px) {
+  .about {
+    position: relative !important;
+  }
+  .about .section-heading {
+    position: static !important;
+  }
+  .about .section-heading .explore-cue {
+    position: absolute !important;
+    top: 0 !important;
+    left: 50% !important;
+    width: max-content !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 0 8px !important;
+    transform: translateX(-50%) !important;
+    z-index: 2 !important;
+  }
+  .about .section-heading .explore-cue-heading {
+    width: auto !important;
+    justify-content: center !important;
+  }
+}

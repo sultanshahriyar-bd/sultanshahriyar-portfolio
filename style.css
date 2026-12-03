@@ -2223,3 +2223,28 @@ a, button {
   .topbar nav { gap: 2px !important; font-size: 6.5px !important; }
   .topbar nav .nav-cta { padding: 4px 4px !important; }
 }
+
+
+/* Restore comfortable spacing between all mobile navigation tabs. */
+@media (max-width: 800px) {
+  .topbar nav {
+    column-gap: 5px !important;
+    row-gap: 5px !important;
+  }
+}
+@media (max-width: 420px) {
+  .topbar nav {
+    gap: 4px !important;
+    font-size: 7px !important;
+  }
+  .topbar nav a {
+    padding-left: 3px !important;
+    padding-right: 3px !important;
+  }
+}
+@media (max-width: 360px) {
+  .topbar nav {
+    gap: 3px !important;
+    font-size: 6.8px !important;
+  }
+}

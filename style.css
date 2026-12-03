@@ -1129,3 +1129,18 @@ footer>a:last-child{letter-spacing:1px}
     column-gap: 2.5px !important;
   }
 }
+
+
+/* Mobile: cut the actual space between each ticker word and star separator in half. */
+@media screen and (max-width: 600px) {
+  section.ticker {
+    display: flex !important;
+    column-gap: 1px !important;
+    gap: 1px !important;
+  }
+  section.ticker > span,
+  section.ticker > i {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}

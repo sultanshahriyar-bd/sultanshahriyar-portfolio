@@ -1008,3 +1008,20 @@ footer>a:last-child{letter-spacing:1px}
     padding-right: 3px;
   }
 }
+
+/* Restore the smaller mobile hero button size while keeping the corrected layout. */
+@media (max-width: 600px) {
+  .hero-actions .button {
+    min-height: 32px;
+    padding: 7px 4px;
+    font-size: 7.5px;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 380px) {
+  .hero-actions .button {
+    min-height: 30px;
+    padding: 6px 3px;
+    font-size: 7px;
+  }
+}

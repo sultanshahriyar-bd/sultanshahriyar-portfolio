@@ -1082,3 +1082,15 @@ footer>a:last-child{letter-spacing:1px}
     margin-top: 8px !important;
   }
 }
+
+
+/* Reduce spacing between the four mobile ticker labels by approximately half. */
+@media (max-width: 600px) {
+  .ticker {
+    column-gap: 5px !important;
+    row-gap: 4px !important;
+  }
+  .ticker i {
+    margin: 0 !important;
+  }
+}

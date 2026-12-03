@@ -1463,3 +1463,35 @@ footer>a:last-child{letter-spacing:1px}
     text-align: left !important;
   }
 }
+
+
+/* Desktop hero facts: place each supporting label clearly below its heading. */
+@media (min-width: 801px) {
+  .hero .quick-facts {
+    align-items: start !important;
+    padding-top: 14px !important;
+    bottom: 18px !important;
+  }
+  .hero .quick-facts div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    white-space: normal !important;
+    min-width: 0 !important;
+  }
+  .hero .quick-facts strong {
+    display: block !important;
+    line-height: 1.25 !important;
+  }
+  .hero .quick-facts span {
+    display: block !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    overflow-wrap: anywhere !important;
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+    max-width: 100% !important;
+  }
+}

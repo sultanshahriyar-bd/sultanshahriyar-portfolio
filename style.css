@@ -1362,3 +1362,15 @@ footer>a:last-child{letter-spacing:1px}
     transform: translateY(-7px) !important;
   }
 }
+
+
+/* Restore the original fixed gold-gradient SWIPE cue, raised slightly. */
+@media (max-width: 600px) {
+  section.ticker::after {
+    background: linear-gradient(90deg, rgba(201,164,95,0), var(--gold) 25%) !important;
+    margin-left: -58px !important;
+    align-self: flex-start !important;
+    height: 18px !important;
+    transform: translateY(-7px) !important;
+  }
+}

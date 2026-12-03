@@ -2203,19 +2203,23 @@ a, button {
 }
 
 
-/* Keep Achievement directly accessible in the compact mobile navigation. */
+/* Keep every navigation item, including Home and About, visible on mobile. */
 @media (max-width: 800px) {
+  .topbar nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: clamp(2px, 0.8vw, 6px) !important;
+    white-space: nowrap !important;
+  }
+  .topbar nav a,
+  .topbar nav a:first-child,
   .topbar nav a:nth-child(2),
   .topbar nav a:nth-child(5) {
-    display: none !important;
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
   }
 }
 @media (max-width: 420px) {
-  .topbar nav a:first-child {
-    display: none !important;
-  }
-  .topbar nav {
-    gap: 8px !important;
-    font-size: 9px !important;
-  }
+  .topbar nav { gap: 2px !important; font-size: 6.5px !important; }
+  .topbar nav .nav-cta { padding: 4px 4px !important; }
 }

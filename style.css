@@ -1225,3 +1225,70 @@ footer>a:last-child{letter-spacing:1px}
     padding: 6px 3px !important;
   }
 }
+
+
+/* Clear navigation affordance: hover, keyboard focus, press and current section. */
+.topbar nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.topbar nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform .2s ease;
+}
+.topbar nav a:hover,
+.topbar nav a:focus-visible,
+.topbar nav a[aria-current="location"] {
+  color: var(--navy) !important;
+}
+.topbar nav a:hover::after,
+.topbar nav a:focus-visible::after,
+.topbar nav a[aria-current="location"]::after {
+  transform: scaleX(1);
+}
+.topbar nav a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
+@media (max-width: 600px) {
+  .topbar nav {
+    gap: clamp(5px, 1.5vw, 9px) !important;
+  }
+  .topbar nav a {
+    padding: 5px 1px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    font-size: clamp(6.5px, 2vw, 8.5px) !important;
+    transition: color .18s ease, opacity .18s ease;
+  }
+  .topbar nav a::after {
+    bottom: -5px;
+    height: 2px;
+  }
+  .topbar nav a:active {
+    color: var(--gold) !important;
+    opacity: .72;
+  }
+  .topbar nav a:active::after {
+    transform: scaleX(1);
+  }
+  .topbar nav a[aria-current="location"] {
+    color: var(--gold) !important;
+  }
+}
+@media (max-width: 380px) {
+  .topbar nav { gap: 4px !important; }
+  .topbar nav a { font-size: 6.2px !important; }
+}

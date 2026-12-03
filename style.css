@@ -2072,3 +2072,18 @@ a, button {
   0% { opacity: .95; transform: scale(.35); }
   100% { opacity: 0; transform: scale(1.8); }
 }
+
+
+/* Make the entire Download CV button turn gold during its tap flash. */
+.hero-actions .button.secondary:active,
+.hero-actions .button.secondary:focus,
+.hero-actions .button.secondary:focus-visible {
+  background: var(--gold) !important;
+  color: var(--navy) !important;
+  border-color: var(--gold) !important;
+  -webkit-tap-highlight-color: transparent !important;
+  outline-color: var(--gold) !important;
+}
+.hero-actions .button.secondary:active::after {
+  background: radial-gradient(circle, rgba(255,232,180,.98) 0%, rgba(201,164,95,.9) 58%, rgba(201,164,95,0) 100%) !important;
+}

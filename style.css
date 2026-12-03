@@ -191,3 +191,99 @@ footer>a:last-child{letter-spacing:1px}
  .skills-grid{grid-template-columns:1fr}
  .contact-details{grid-template-columns:1fr}
 }
+
+
+/* Final mobile polish — desktop styles remain untouched. */
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 36px;
+    padding-bottom: 30px;
+    gap: 4px;
+  }
+  .hero .eyebrow {
+    margin-bottom: 13px;
+    letter-spacing: 1.5px;
+  }
+  .hero h1 {
+    font-size: clamp(35px, 8.5vw, 40px);
+    line-height: 1.04;
+    letter-spacing: -1.7px;
+    margin-bottom: 14px;
+  }
+  .hero h2 {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+  .lead {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .hero-actions {
+    gap: 8px;
+    margin: 17px 0 21px;
+  }
+  .button {
+    min-height: 42px;
+    padding: 11px 13px;
+    font-size: 9px;
+  }
+  .quick-facts {
+    padding-top: 13px;
+    gap: 9px;
+  }
+  .quick-facts strong {
+    font-size: 13px;
+  }
+  .quick-facts span {
+    font-size: 8px;
+    line-height: 1.35;
+  }
+  .hero-visual {
+    height: 245px;
+    margin-top: 3px;
+  }
+  .portrait-frame {
+    width: 170px;
+    height: 220px;
+    padding: 7px;
+  }
+  .orbit {
+    width: 235px;
+    height: 235px;
+  }
+  .orbit-two {
+    width: 265px;
+    height: 265px;
+  }
+  .vertical-label {
+    right: -25px;
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+  .hero-stamp {
+    bottom: 0;
+    padding: 8px 11px;
+  }
+  .hero-stamp b {
+    font-size: 16px;
+  }
+}
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 34px;
+    letter-spacing: -1.4px;
+  }
+  .hero-actions {
+    gap: 7px;
+  }
+  .button {
+    padding: 10px 11px;
+    font-size: 8px;
+  }
+  .portrait-frame {
+    width: 160px;
+    height: 208px;
+  }
+}

@@ -1730,3 +1730,44 @@ footer>a:last-child{letter-spacing:1px}
   .explore-rule { max-width: 58px; }
   .explore-chevron { font-size: 25px; margin-top: 7px; }
 }
+
+
+/* Reduce the complete Explore More cue to one-third of its previous size. */
+.explore-cue {
+  min-height: 44px !important;
+  padding: 8px 8px 6px !important;
+  gap: 2px !important;
+}
+.explore-cue-heading {
+  width: min(187px, 100%) !important;
+  gap: 9px !important;
+  font-size: clamp(5px, .67vw, 7px) !important;
+  letter-spacing: .67px !important;
+}
+.explore-rule {
+  height: 1px !important;
+  max-width: 40px !important;
+}
+.explore-chevron {
+  font-size: 9px !important;
+  line-height: .48 !important;
+  margin-top: 2px !important;
+}
+@media (max-width: 600px) {
+  .explore-cue {
+    min-height: 37px !important;
+    padding: 6px 5px 5px !important;
+    gap: 1px !important;
+  }
+  .explore-cue-heading {
+    width: min(187px, 100%) !important;
+    gap: 6px !important;
+    font-size: 4.7px !important;
+    letter-spacing: .5px !important;
+  }
+  .explore-rule { max-width: 20px !important; }
+  .explore-chevron {
+    font-size: 8px !important;
+    margin-top: 1px !important;
+  }
+}

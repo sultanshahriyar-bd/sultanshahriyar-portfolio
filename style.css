@@ -637,3 +637,25 @@ footer>a:last-child{letter-spacing:1px}
     margin-top: 0 !important;
   }
 }
+
+
+/* Keep the two hero actions side by side and highlight the CV link in gold. */
+.button.secondary {
+  color: var(--gold-light);
+  border-color: var(--gold);
+}
+@media (max-width: 600px) {
+  .hero-actions {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    width: 100%;
+    gap: 6px;
+  }
+  .hero-actions .button {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 4px;
+    font-size: clamp(6px, 1.9vw, 7.5px);
+    white-space: nowrap;
+  }
+}

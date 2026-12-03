@@ -1823,3 +1823,50 @@ footer>a:last-child{letter-spacing:1px}
     margin-top: 2px !important;
   }
 }
+
+
+/* Final Explore More typography: lower and bolder heading, larger bold gold symbols. */
+.explore-cue {
+  padding-top: 13px !important;
+  padding-bottom: 5px !important;
+}
+.explore-cue-heading {
+  font-size: clamp(12px, 1.35vw, 14px) !important;
+  font-weight: 900 !important;
+  color: #080808 !important;
+  letter-spacing: .9px !important;
+  transform: translateY(3px);
+}
+.explore-rule {
+  height: 3px !important;
+  max-width: 52px !important;
+  font-weight: 900 !important;
+}
+.explore-chevron {
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  line-height: .5 !important;
+  margin-top: 4px !important;
+  color: var(--gold) !important;
+  -webkit-text-stroke: .35px var(--gold);
+}
+@media (max-width: 600px) {
+  .explore-cue {
+    padding-top: 10px !important;
+    padding-bottom: 4px !important;
+  }
+  .explore-cue-heading {
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    transform: translateY(2px);
+  }
+  .explore-rule {
+    height: 2px !important;
+    max-width: 28px !important;
+  }
+  .explore-chevron {
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    margin-top: 3px !important;
+  }
+}

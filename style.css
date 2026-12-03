@@ -1294,12 +1294,12 @@ footer>a:last-child{letter-spacing:1px}
 }
 
 
-/* Mobile ticker swipe cue: place the hint below the labels, never over them. */
+/* Mobile ticker swipe cue: keep the original gold fade fixed at the right, with reserved space so labels stay clear. */
 @media (max-width: 600px) {
   section.ticker {
     position: relative;
-    padding-right: 3vw !important;
-    padding-bottom: 21px !important;
+    padding-right: 72px !important;
+    padding-bottom: 9px !important;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x proximity;
@@ -1311,19 +1311,21 @@ footer>a:last-child{letter-spacing:1px}
   }
   section.ticker::after {
     content: "SWIPE →";
-    position: absolute;
-    right: 8px;
-    bottom: 3px;
+    position: sticky;
+    right: 0;
     z-index: 2;
-    display: block;
-    padding: 2px 6px;
-    border-radius: 2px;
-    background: var(--navy);
-    color: var(--gold-light);
+    flex: 0 0 58px;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0;
+    padding-left: 7px;
+    background: linear-gradient(90deg, rgba(201,164,95,0), var(--gold) 25%);
+    color: var(--navy);
     font-size: 7px;
     font-weight: 800;
-    letter-spacing: .5px;
-    line-height: 1.2;
+    letter-spacing: .45px;
     white-space: nowrap;
     pointer-events: none;
   }

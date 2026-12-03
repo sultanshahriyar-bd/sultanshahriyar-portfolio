@@ -1094,3 +1094,29 @@ footer>a:last-child{letter-spacing:1px}
     margin: 0 !important;
   }
 }
+
+
+/* Keep the seven expertise labels in one compact horizontal ticker line. */
+.ticker {
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+  gap: 7px !important;
+  white-space: nowrap !important;
+  overflow-x: auto !important;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 12px 3vw !important;
+  font-size: 8px !important;
+}
+.ticker::-webkit-scrollbar { display: none; }
+.ticker i { flex: 0 0 auto; font-size: 13px !important; }
+.ticker span { flex: 0 0 auto; }
+@media (max-width: 600px) {
+  .ticker {
+    gap: 5px !important;
+    padding: 9px 3vw !important;
+    font-size: 6px !important;
+    letter-spacing: .35px !important;
+  }
+  .ticker i { font-size: 9px !important; }
+}

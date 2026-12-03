@@ -143,7 +143,6 @@
         });
       }
 
-(() => {
       const links = Array.from(document.querySelectorAll('.topbar nav a[href^="#"]'));
       const sections = links
         .map(link => document.querySelector(link.getAttribute('href')))

@@ -1046,3 +1046,27 @@ footer>a:last-child{letter-spacing:1px}
     font-size: 6px !important;
   }
 }
+
+
+/* Make both mobile hero action boxes half their previous width and height. */
+@media (max-width: 600px) {
+  .hero-actions {
+    width: 50% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    gap: 5px !important;
+  }
+  .hero-actions .button {
+    width: 100% !important;
+    min-height: 14px !important;
+    padding: 2px 1px !important;
+    font-size: 6px !important;
+    line-height: 1 !important;
+  }
+}
+@media (max-width: 380px) {
+  .hero-actions .button {
+    min-height: 13px !important;
+    font-size: 5.5px !important;
+  }
+}

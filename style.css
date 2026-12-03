@@ -1888,3 +1888,36 @@ footer>a:last-child{letter-spacing:1px}
 @media (max-width: 600px) {
   .explore-cue-heading { transform: translateY(10px) !important; }
 }
+
+
+/* Integrate Explore More into the Professional Profile section; remove the separate white spacer. */
+.about .section-heading .explore-cue {
+  width: fit-content !important;
+  min-height: 0 !important;
+  padding: 0 0 18px !important;
+  margin: 0 0 2px !important;
+  gap: 4px !important;
+  background: transparent !important;
+  align-items: flex-start !important;
+}
+.about .section-heading .explore-cue-heading {
+  width: auto !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  transform: none !important;
+}
+.about .section-heading .explore-rule {
+  flex: 0 0 30px !important;
+}
+.about .section-heading .explore-chevron {
+  align-self: center !important;
+  margin-top: 1px !important;
+}
+@media (max-width: 600px) {
+  .about .section-heading .explore-cue {
+    padding-bottom: 14px !important;
+  }
+  .about .section-heading .explore-cue-heading {
+    font-size: 11.5px !important;
+  }
+}

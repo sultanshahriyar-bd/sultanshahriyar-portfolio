@@ -1353,3 +1353,12 @@ footer>a:last-child{letter-spacing:1px}
     background: transparent !important;
   }
 }
+
+
+/* Keep the transparent SWIPE cue in its previous right-edge position and lift it slightly. */
+@media (max-width: 600px) {
+  section.ticker::after {
+    margin-left: -58px !important;
+    transform: translateY(-7px) !important;
+  }
+}

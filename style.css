@@ -1120,3 +1120,12 @@ footer>a:last-child{letter-spacing:1px}
   }
   .ticker i { font-size: 9px !important; }
 }
+
+
+/* Halve the spacing between mobile ticker labels again. */
+@media (max-width: 600px) {
+  .ticker {
+    gap: 2.5px !important;
+    column-gap: 2.5px !important;
+  }
+}

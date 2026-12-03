@@ -2024,3 +2024,16 @@ footer>a:last-child{letter-spacing:1px}
     top: 0.2in !important;
   }
 }
+
+
+/* Keep hero action links above decorative layers and fully clickable. */
+.hero-actions {
+  position: relative !important;
+  z-index: 5 !important;
+}
+.hero-actions .button {
+  position: relative !important;
+  z-index: 6 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}

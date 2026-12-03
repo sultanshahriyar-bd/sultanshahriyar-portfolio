@@ -1495,3 +1495,52 @@ footer>a:last-child{letter-spacing:1px}
     max-width: 100% !important;
   }
 }
+
+
+/* Minimal desktop mouse scroll cue in the existing navy-and-gold palette. */
+.scroll-cue {
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #10263d;
+  color: #c9a45f;
+  text-decoration: none;
+  position: relative;
+  z-index: 2;
+}
+.scroll-mouse {
+  width: 17px;
+  height: 27px;
+  border: 1.5px solid #c9a45f;
+  border-radius: 10px;
+  display: inline-flex;
+  justify-content: center;
+  padding-top: 5px;
+  box-sizing: border-box;
+}
+.scroll-wheel {
+  width: 2px;
+  height: 5px;
+  border-radius: 2px;
+  background: #c9a45f;
+  animation: scroll-wheel-move 1.25s ease-in-out infinite;
+}
+.scroll-cue-text {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+.scroll-cue:hover { color: #f0d59b; }
+.scroll-cue:hover .scroll-mouse { border-color: #f0d59b; }
+@keyframes scroll-wheel-move {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(7px); opacity: .25; }
+}
+@media (max-width: 800px) {
+  .scroll-cue { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-wheel { animation: none; }
+}

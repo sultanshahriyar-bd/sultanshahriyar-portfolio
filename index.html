@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=ticker-spacing-final-20261204-0249" />
+  <link rel="stylesheet" href="style.css?v=nav-indicator-20261204" />
 </head>
 <body>
   <header class="topbar">
@@ -126,5 +126,45 @@
     </section>
   </main>
   <footer><a class="brand" href="#home">SS<span>.</span></a><p>© 2026 Md. Sultan Shahriyar · Professional Portfolio</p><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <script>
+    (() => {
+      const links = Array.from(document.querySelectorAll('.topbar nav a[href^="#"]'));
+      const sections = links
+        .map(link => document.querySelector(link.getAttribute('href')))
+        .filter(Boolean);
+
+      const setCurrent = (id) => {
+        links.forEach(link => {
+          if (link.getAttribute('href') === '#' + id) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      links.forEach(link => {
+        link.addEventListener('click', () => {
+          const id = link.getAttribute('href').slice(1);
+          setCurrent(id);
+        });
+      });
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          const visible = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+          if (visible.length) setCurrent(visible[0].target.id);
+        }, {
+          rootMargin: '-18% 0px -65% 0px',
+          threshold: [0, 0.1, 0.25, 0.5]
+        });
+        sections.forEach(section => observer.observe(section));
+      }
+    })();
+  </script>
+
 </body>
 </html>

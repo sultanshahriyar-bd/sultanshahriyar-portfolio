@@ -1393,3 +1393,40 @@ footer>a:last-child{letter-spacing:1px}
     transform: rotate(0deg) !important;
   }
 }
+
+
+/* Desktop: place DPHE, project scope and qualifications on one lower row without moving the portrait. */
+@media (min-width: 801px) {
+  .hero-copy {
+    padding-bottom: 76px;
+  }
+  .hero .quick-facts {
+    position: absolute;
+    left: max(8vw, 24px);
+    right: max(8vw, 24px);
+    bottom: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1.55fr .85fr;
+    align-items: center;
+    gap: 24px;
+    margin: 0;
+    padding-top: 14px;
+    border-top: 1px solid #34495d;
+    z-index: 3;
+  }
+  .hero .quick-facts div {
+    min-width: 0;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 10px;
+    white-space: nowrap;
+  }
+  .hero .quick-facts strong {
+    flex: 0 0 auto;
+  }
+  .hero .quick-facts span {
+    min-width: 0;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+}

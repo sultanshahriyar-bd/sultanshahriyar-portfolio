@@ -1374,3 +1374,11 @@ footer>a:last-child{letter-spacing:1px}
     transform: translateY(-7px) !important;
   }
 }
+
+
+/* Remove only the background behind the raised mobile SWIPE cue. */
+@media (max-width: 600px) {
+  section.ticker::after {
+    background: transparent !important;
+  }
+}

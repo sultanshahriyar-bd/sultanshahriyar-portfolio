@@ -27,8 +27,8 @@
         <h2>Project Execution &amp; Administration Professional</h2>
         <p class="lead">Experienced in coordinating project activities, site operations, workforce supervision, inventory, procurement and operational accounts.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#experience">Explore Experience <b>↗</b></a>
-          <a class="button secondary" href="Sultan-Shahriyar-CV.pdf" target="_blank" rel="noopener">Download CV ↓</a>  
+          <a class="button primary" href="#experience" id="explore-experience">Explore Experience <b>↗</b></a>
+          <a class="button secondary" href="./Sultan-Shahriyar-CV.pdf" download="Md-Sultan-Shahriyar-CV.pdf">Download CV ↓</a>  
         </div>
         <div class="quick-facts">
           <div><strong>DPHE</strong><span>Flood Project Netrokona (GOB-ADB)</span></div>
@@ -133,6 +133,17 @@
 
   <script>
     (() => {
+      const exploreButton = document.getElementById('explore-experience');
+      const experienceSection = document.getElementById('experience');
+      if (exploreButton && experienceSection) {
+        exploreButton.addEventListener('click', (event) => {
+          event.preventDefault();
+          experienceSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.replaceState(null, '', '#experience');
+        });
+      }
+
+(() => {
       const links = Array.from(document.querySelectorAll('.topbar nav a[href^="#"]'));
       const sections = links
         .map(link => document.querySelector(link.getAttribute('href')))

@@ -1787,3 +1787,39 @@ footer>a:last-child{letter-spacing:1px}
     font-size: 7px !important;
   }
 }
+
+
+/* Stronger Explore More heading and larger gold decorative marks; preserve compact section height. */
+.explore-cue-heading {
+  font-size: clamp(10px, 1.15vw, 12px) !important;
+  color: #111111 !important;
+  letter-spacing: .8px !important;
+}
+.explore-rule {
+  height: 2px !important;
+  max-width: 48px !important;
+  background: linear-gradient(90deg, transparent, var(--gold)) !important;
+}
+.explore-rule:last-child {
+  background: linear-gradient(90deg, var(--gold), transparent) !important;
+}
+.explore-chevron {
+  font-size: 13px !important;
+  line-height: .5 !important;
+  color: var(--gold) !important;
+  margin-top: 3px !important;
+}
+@media (max-width: 600px) {
+  .explore-cue-heading {
+    font-size: 8.5px !important;
+    letter-spacing: .7px !important;
+  }
+  .explore-rule {
+    max-width: 25px !important;
+    height: 1.5px !important;
+  }
+  .explore-chevron {
+    font-size: 11px !important;
+    margin-top: 2px !important;
+  }
+}

@@ -1430,3 +1430,36 @@ footer>a:last-child{letter-spacing:1px}
     white-space: nowrap;
   }
 }
+
+
+/* Desktop hero facts: restore readable type, align the rule to the content edge, and separate from the copy above. */
+@media (min-width: 801px) {
+  .hero-copy {
+    padding-bottom: 126px !important;
+  }
+  .hero .quick-facts {
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 24px !important;
+    grid-template-columns: 1fr 1.6fr .9fr !important;
+    gap: 28px !important;
+    padding-top: 16px !important;
+    border-top: 1px solid #34495d !important;
+    text-align: left !important;
+  }
+  .hero .quick-facts div {
+    justify-content: flex-start !important;
+    align-items: baseline !important;
+    gap: 11px !important;
+    text-align: left !important;
+  }
+  .hero .quick-facts strong {
+    font-size: 18px !important;
+    line-height: 1.25 !important;
+  }
+  .hero .quick-facts span {
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+  }
+}

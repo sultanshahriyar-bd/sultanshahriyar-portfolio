@@ -1935,3 +1935,24 @@ footer>a:last-child{letter-spacing:1px}
 .about .section-heading .explore-chevron {
   align-self: center !important;
 }
+
+
+/* Desktop only: center the Explore More cue horizontally in its profile column. */
+@media (min-width: 801px) {
+  .about .section-heading .explore-cue {
+    width: 100% !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .about .section-heading .explore-cue-heading {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  .about .section-heading .explore-chevron {
+    align-self: center !important;
+  }
+}

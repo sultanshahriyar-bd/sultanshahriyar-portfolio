@@ -618,3 +618,14 @@ footer>a:last-child{letter-spacing:1px}
     padding-bottom: 6px !important;
   }
 }
+
+
+/* Restore a balanced 0.2-inch breathing space in the two mobile areas. */
+@media (max-width: 600px) {
+  .hero.section {
+    padding-top: 19px !important;
+  }
+  .ticker {
+    margin-top: 19px !important;
+  }
+}

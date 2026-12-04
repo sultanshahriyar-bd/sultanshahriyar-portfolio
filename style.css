@@ -3386,3 +3386,19 @@ a, button {
 }
 
 
+
+
+/* Requested refinement: raise tagline by 0.2in, enlarge 1.5x, bold black. */
+.about .section-heading .excellence-tagline {
+  position: relative !important;
+  top: -0.2in !important;
+  color: #000000 !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: #000000 !important;
+  text-shadow: none !important;
+  font-size: clamp(13.5px, 1.5vw, 18px) !important;
+  font-weight: 900 !important;
+  letter-spacing: 1.15px !important;
+}

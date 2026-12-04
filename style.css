@@ -3402,3 +3402,7 @@ a, button {
   font-weight: 900 !important;
   letter-spacing: 1.15px !important;
 }
+
+
+/* User request: remove the “COMMITTED TO PROFESSIONAL EXCELLENCE” tagline. */
+.excellence-tagline { display: none !important; }

@@ -2356,3 +2356,18 @@ a, button {
   height: 17px !important;
 }
 .contact-socials, .contact-actions { gap: 10px !important; }
+
+
+/* Small inline email icon in the contact details. */
+.contact-email-value {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+.contact-email-value svg {
+  display: block;
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  fill: var(--gold-light);
+}

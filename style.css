@@ -3113,3 +3113,18 @@ a, button {
     transform:none !important;
   }
 }
+
+
+/* Increase the LinkedIn “in” mark by a further half of its current displayed size. */
+@media (min-width:701px) {
+  .contact-social-icon.linkedin-icon-link svg {
+    width:78% !important;
+    height:78% !important;
+    overflow:visible !important;
+    transform:scale(2.4) !important;
+    transform-origin:center center !important;
+  }
+  .contact-social-icon.linkedin-icon-link svg path {
+    transform:none !important;
+  }
+}

@@ -3258,3 +3258,20 @@ a, button {
 @media (max-width:700px) {
   .contact-card { border-radius:0 !important; }
 }
+
+
+/* User refinement: lift Explore More slightly and keep it middle-aligned. */
+.about .section-heading .explore-cue {
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+.about .section-heading .explore-cue-heading {
+  justify-content: center !important;
+  text-align: center !important;
+}
+@media (min-width: 801px) {
+  .about .section-heading .explore-cue {
+    top: 0.14in !important;
+  }
+}

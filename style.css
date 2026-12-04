@@ -2416,3 +2416,35 @@ a, button {
   filter: brightness(.92);
   color: #fff !important;
 }
+
+
+/* Revert contact logos to the previous navy-and-gold appearance. */
+.contact-social-icon, .contact-action {
+  border: 1px solid rgba(201,164,95,.65) !important;
+  border-radius: 8px !important;
+  color: var(--gold-light) !important;
+  background: rgba(201,164,95,.08) !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  fill: currentColor !important;
+}
+.contact-social-icon.facebook-icon {
+  border-radius: 8px !important;
+}
+.contact-social-icon:hover, .contact-action:hover,
+.contact-social-icon:focus-visible, .contact-action:focus-visible {
+  background: var(--gold) !important;
+  color: var(--navy) !important;
+  box-shadow: 0 0 0 5px rgba(201,164,95,.15) !important;
+  filter: none !important;
+  outline: none;
+}
+.contact-social-icon:active, .contact-action:active {
+  transform: scale(.91);
+  background: rgba(201,164,95,.08) !important;
+  color: var(--gold-light) !important;
+  box-shadow: 0 0 0 9px rgba(201,164,95,.22) !important;
+  filter: none !important;
+}

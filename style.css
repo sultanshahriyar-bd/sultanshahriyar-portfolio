@@ -2501,3 +2501,13 @@ a, button {
 .contact-social-icon:focus-visible, .contact-action:focus-visible {
   color: #8ecbff !important;
 }
+
+
+/* Contact icons: change every inner mark to deep navy blue; retain gold outlines. */
+.contact-email-value svg { fill: #0b1d31 !important; }
+.contact-email-value svg path { fill: #0b1d31 !important; }
+.contact-social-icon, .contact-action { color: #0b1d31 !important; }
+.contact-social-icon svg, .contact-action svg { fill: #0b1d31 !important; }
+.contact-social-icon:hover, .contact-action:hover,
+.contact-social-icon:focus-visible, .contact-action:focus-visible,
+.contact-social-icon:active, .contact-action:active { color: #0b1d31 !important; }

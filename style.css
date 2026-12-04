@@ -2684,3 +2684,26 @@ a, button {
   background: #0b1d31 !important;
   color: #d8b875 !important;
 }
+
+
+/* Make LinkedIn exactly match the other navy-and-gold rounded-square icons. */
+.contact-social-icon.linkedin-icon-link.brand-linkedin {
+  width: 42px !important;
+  height: 42px !important;
+  flex: 0 0 42px !important;
+  border: 1px solid rgba(201,164,95,.85) !important;
+  border-radius: 10px !important;
+  background: #0b1d31 !important;
+  color: #d8b875 !important;
+  padding: 0 !important;
+}
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg {
+  width: 21px !important;
+  height: 21px !important;
+  background: transparent !important;
+  fill: #d8b875 !important;
+}
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg circle,
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg path {
+  fill: #d8b875 !important;
+}

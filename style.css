@@ -3082,3 +3082,19 @@ a, button {
     transform:none !important;
   }
 }
+
+
+/* Make the complete white LinkedIn “in” mark substantially larger on desktop,
+   scaling the dot and letters together so the dot stays aligned over the i. */
+@media (min-width:701px) {
+  .contact-social-icon.linkedin-icon-link svg {
+    width:78% !important;
+    height:78% !important;
+    overflow:visible !important;
+    transform:scale(1.45) !important;
+    transform-origin:center center !important;
+  }
+  .contact-social-icon.linkedin-icon-link svg path {
+    transform:none !important;
+  }
+}

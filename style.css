@@ -3128,3 +3128,14 @@ a, button {
     transform:none !important;
   }
 }
+
+
+/* Contact Info: remove section/card background fills and the surrounding border. */
+.contact-landscape {
+  background:transparent !important;
+}
+.contact-card {
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+}

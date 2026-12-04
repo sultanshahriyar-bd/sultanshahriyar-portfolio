@@ -2286,3 +2286,59 @@ a, button {
   transform: scale(.9);
   box-shadow: 0 0 0 9px rgba(201,164,95,.24);
 }
+
+
+/* Refined, left-aligned contact links and action icons. */
+.contact-details-redesigned {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 23px !important;
+  max-width: 700px;
+}
+.contact-details-redesigned > div { align-items: flex-start !important; }
+.contact-socials, .contact-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 13px !important;
+}
+.contact-social-icon, .contact-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  box-sizing: border-box;
+  border: 1px solid rgba(201,164,95,.65);
+  border-radius: 10px;
+  color: var(--gold-light);
+  background: rgba(201,164,95,.08);
+  transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.contact-social-icon svg, .contact-action svg {
+  display: block;
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+.contact-social-icon.facebook-icon { cursor: default; }
+.contact-social-icon:hover, .contact-action:hover,
+.contact-social-icon:focus-visible, .contact-action:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+  box-shadow: 0 0 0 5px rgba(201,164,95,.15);
+  outline: none;
+}
+.contact-social-icon:active, .contact-action:active {
+  transform: scale(.91);
+  box-shadow: 0 0 0 9px rgba(201,164,95,.22);
+}
+.contact-action.whatsapp-action { color: var(--gold-light); }
+@media (max-width: 800px) {
+  .contact-details-redesigned { gap: 21px !important; }
+  .contact-socials, .contact-actions { gap: 12px !important; }
+}

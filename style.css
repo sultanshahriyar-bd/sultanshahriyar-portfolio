@@ -2477,3 +2477,27 @@ a, button {
 .contact-action.phone-action svg {
   fill: var(--navy) !important;
 }
+
+
+/* Contact icons: gold circular outlines with light-blue inner marks. */
+.contact-email-value svg {
+  border: 1px solid rgba(201,164,95,.85) !important;
+  border-radius: 50% !important;
+  padding: 5px !important;
+  box-sizing: content-box !important;
+}
+.contact-email-value svg path {
+  fill: #8ecbff !important;
+}
+.contact-social-icon, .contact-action {
+  border: 1px solid rgba(201,164,95,.85) !important;
+  color: #8ecbff !important;
+  background: rgba(201,164,95,.08) !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  fill: #8ecbff !important;
+}
+.contact-social-icon:hover, .contact-action:hover,
+.contact-social-icon:focus-visible, .contact-action:focus-visible {
+  color: #8ecbff !important;
+}

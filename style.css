@@ -3070,3 +3070,15 @@ a, button {
     transform-origin:center;
   }
 }
+
+
+/* Correct LinkedIn mark: scale the complete logo uniformly, keeping the i-dot centered. */
+@media (min-width:701px) {
+  .contact-social-icon.linkedin-icon-link svg {
+    width:78% !important;
+    height:78% !important;
+  }
+  .contact-social-icon.linkedin-icon-link svg path {
+    transform:none !important;
+  }
+}

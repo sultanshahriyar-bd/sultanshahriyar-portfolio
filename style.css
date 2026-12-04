@@ -3027,3 +3027,36 @@ a, button {
     line-height:1.35 !important;
   }
 }
+
+
+/* Slightly enlarge Contact section typography and icons on desktop only. */
+@media (min-width:701px) {
+  .contact-heading h2 {
+    font-size:clamp(38px, 7.8vw, 120px) !important;
+  }
+  .contact-info-item > span {
+    font-size:clamp(17px, 3.5vw, 52px) !important;
+  }
+  .contact-email-value,
+  .contact-phone-line a,
+  .contact-location-line {
+    font-size:clamp(12px, 2.75vw, 42px) !important;
+  }
+  .contact-email-value svg,
+  .contact-phone-symbol,
+  .contact-location-line svg {
+    width:clamp(36px, 5.5vw, 82px) !important;
+    height:clamp(36px, 5.5vw, 82px) !important;
+    flex-basis:clamp(36px, 5.5vw, 82px) !important;
+  }
+  .contact-social-icon,
+  .contact-action,
+  .contact-social-icon.linkedin-icon-link.brand-linkedin {
+    width:clamp(36px, 5.3vw, 82px) !important;
+    height:clamp(36px, 5.3vw, 82px) !important;
+    flex-basis:clamp(36px, 5.3vw, 82px) !important;
+  }
+  .contact-note {
+    font-size:clamp(11px, 2.2vw, 32px) !important;
+  }
+}

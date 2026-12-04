@@ -2535,3 +2535,15 @@ a, button {
 .contact-social-icon:active, .contact-action:active {
   filter: brightness(1.08);
 }
+
+
+/* LinkedIn: original blue mark background with white "in", gold outer ring. */
+.brand-linkedin {
+  color: #ffffff !important;
+  background: #0A66C2 !important;
+  border-color: rgba(201,164,95,.85) !important;
+}
+.brand-linkedin svg,
+.brand-linkedin svg path {
+  fill: #ffffff !important;
+}

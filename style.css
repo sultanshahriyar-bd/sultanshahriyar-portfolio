@@ -2390,3 +2390,29 @@ a, button {
   width: 14px;
   height: 14px;
 }
+
+
+/* Use recognizable brand colours and white marks for social/contact icons. */
+.contact-social-icon, .contact-action {
+  border: 0 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  fill: currentColor !important;
+}
+.brand-linkedin { background: #0A66C2 !important; border-radius: 7px !important; }
+.brand-facebook { background: #1877F2 !important; border-radius: 50% !important; }
+.brand-whatsapp { background: #25D366 !important; border-radius: 50% !important; }
+.brand-call { background: #20A464 !important; border-radius: 50% !important; }
+.brand-message { background: #1687E8 !important; border-radius: 50% !important; }
+.contact-social-icon:hover, .contact-action:hover,
+.contact-social-icon:focus-visible, .contact-action:focus-visible {
+  filter: brightness(1.08);
+  color: #fff !important;
+  box-shadow: 0 0 0 4px rgba(201,164,95,.2) !important;
+}
+.contact-social-icon:active, .contact-action:active {
+  filter: brightness(.92);
+  color: #fff !important;
+}

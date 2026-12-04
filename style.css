@@ -3098,3 +3098,18 @@ a, button {
     transform:none !important;
   }
 }
+
+
+/* Slight additional enlargement of the complete LinkedIn “in” mark on desktop. */
+@media (min-width:701px) {
+  .contact-social-icon.linkedin-icon-link svg {
+    width:78% !important;
+    height:78% !important;
+    overflow:visible !important;
+    transform:scale(1.6) !important;
+    transform-origin:center center !important;
+  }
+  .contact-social-icon.linkedin-icon-link svg path {
+    transform:none !important;
+  }
+}

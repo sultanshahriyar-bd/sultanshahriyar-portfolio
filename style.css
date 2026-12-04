@@ -2342,3 +2342,17 @@ a, button {
   .contact-details-redesigned { gap: 21px !important; }
   .contact-socials, .contact-actions { gap: 12px !important; }
 }
+
+
+/* Compact social and contact action marks. */
+.contact-social-icon, .contact-action {
+  flex-basis: 34px !important;
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 8px !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  width: 17px !important;
+  height: 17px !important;
+}
+.contact-socials, .contact-actions { gap: 10px !important; }

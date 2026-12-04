@@ -2707,3 +2707,55 @@ a, button {
 .contact-social-icon.linkedin-icon-link.brand-linkedin svg path {
   fill: #d8b875 !important;
 }
+
+
+/* Responsive landscape Contact Info panel — reference-matched layout */
+.contact-landscape { padding-top: clamp(56px,7vw,88px); padding-bottom: clamp(56px,7vw,88px); background: radial-gradient(ellipse at 15% 10%,#123f76 0%,#082b58 38%,#061d3b 100%); }
+.contact-card { width:100%; max-width:1440px; margin:0 auto; padding:clamp(26px,5.5vw,78px); border:2px solid #2867a6; border-radius:28px; background:linear-gradient(120deg,rgba(3,20,45,.96),rgba(4,28,62,.96)); box-shadow:0 18px 48px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.06); color:#f7f8fb; }
+.contact-heading h2 { margin:0; color:#fff; font:800 clamp(38px,6.5vw,76px)/1.05 Manrope,sans-serif; letter-spacing:-2px; }
+.contact-heading-rule { display:block; width:min(390px,55%); height:4px; margin-top:16px; border-radius:10px; background:linear-gradient(90deg,#ffd15c,rgba(255,209,92,0)); }
+.contact-layout { display:grid; grid-template-columns:1.12fr .88fr; gap:clamp(34px,8vw,110px); padding:clamp(34px,5vw,62px) 0 42px; }
+.contact-column { display:flex; flex-direction:column; gap:clamp(36px,5vw,62px); min-width:0; }
+.contact-info-item { display:flex; flex-direction:column; align-items:flex-start; gap:15px; min-width:0; }
+.contact-info-item > span { color:#e3a184; font:800 clamp(18px,2.7vw,30px)/1.1 Manrope,sans-serif; letter-spacing:.3px; }
+.contact-email-value,.contact-phone-line a,.contact-location-line { display:flex; align-items:center; gap:16px; color:#f3f5fa!important; font:500 clamp(16px,2.3vw,27px)/1.35 "DM Sans",sans-serif; min-width:0; overflow-wrap:anywhere; }
+.contact-email-value svg { width:clamp(38px,5vw,58px)!important; height:clamp(38px,5vw,58px)!important; flex:0 0 clamp(38px,5vw,58px)!important; padding:0!important; border:0!important; border-radius:0!important; background:transparent!important; }
+.contact-socials,.contact-actions { display:flex!important; flex-direction:row!important; align-items:center!important; justify-content:flex-start!important; gap:clamp(12px,2vw,22px)!important; margin:0!important; padding:0!important; }
+.contact-social-icon,.contact-action { width:clamp(42px,5vw,58px)!important; height:clamp(42px,5vw,58px)!important; flex:0 0 clamp(42px,5vw,58px)!important; border:0!important; border-radius:10px!important; background:#1267b6!important; color:#fff!important; display:inline-flex!important; align-items:center!important; justify-content:center!important; }
+.contact-social-icon svg,.contact-action svg { width:65%!important; height:65%!important; fill:currentColor!important; }
+.contact-social-icon.linkedin-icon-link.brand-linkedin { width:clamp(42px,5vw,58px)!important; height:clamp(42px,5vw,58px)!important; flex:0 0 clamp(42px,5vw,58px)!important; border:0!important; border-radius:10px!important; background:#0876a9!important; color:#fff!important; }
+.contact-social-icon.facebook-icon { background:#1877f2!important; color:#fff!important; }
+.contact-phone-line { display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
+.contact-phone-symbol { width:clamp(42px,5vw,58px); height:clamp(42px,5vw,58px); fill:#e7b88e; flex:0 0 auto; }
+.contact-actions { margin-left:clamp(56px,6vw,74px)!important; }
+.contact-action.whatsapp-action { background:#18a95b!important; color:#fff!important; border-radius:50%!important; }
+.contact-action.phone-action { background:#1479df!important; color:#fff!important; border-radius:50%!important; }
+.contact-action.sms-action { background:#e8edf4!important; color:#1b2b40!important; border-radius:10px!important; }
+.contact-location-line { gap:16px; }
+.contact-location-line svg { width:clamp(42px,5vw,58px); height:clamp(42px,5vw,58px); fill:#ef3340; flex:0 0 auto; }
+.contact-note { position:relative; display:flex; align-items:center; gap:18px; border-top:3px solid #d4a94f; padding-top:24px; color:#edf1f7; font:400 clamp(14px,1.9vw,22px)/1.55 "DM Sans",sans-serif; }
+.contact-download-icon { display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; flex:0 0 38px; border:2px solid #e9edf5; border-radius:8px; color:#fff; font-size:30px; line-height:1; }
+.contact-note a { position:absolute; inset:0; border-radius:8px; }
+.contact-note:has(a:hover),.contact-note:has(a:focus-visible) { color:#ffd15c; }
+.contact-landscape a:focus-visible { outline:2px solid #ffd15c; outline-offset:4px; }
+@media(max-width:700px) {
+ .contact-landscape { padding:38px 14px!important; }
+ .contact-card { padding:26px 20px!important; border-radius:19px!important; }
+ .contact-heading h2 { font-size:clamp(36px,10vw,52px); letter-spacing:-1.2px; }
+ .contact-heading-rule { margin-top:12px; width:60%; }
+ .contact-layout { grid-template-columns:1fr; gap:28px; padding:30px 0 30px; }
+ .contact-column { gap:28px; }
+ .contact-info-item { gap:11px; }
+ .contact-info-item > span { font-size:19px; }
+ .contact-email-value,.contact-phone-line a,.contact-location-line { font-size:clamp(14px,4vw,18px); gap:12px; }
+ .contact-email-value svg,.contact-phone-symbol,.contact-location-line svg { width:38px!important; height:38px!important; flex-basis:38px!important; }
+ .contact-social-icon,.contact-action,.contact-social-icon.linkedin-icon-link.brand-linkedin { width:44px!important;height:44px!important;flex-basis:44px!important; }
+ .contact-actions { margin-left:50px!important; }
+ .contact-note { padding-top:18px; gap:12px; font-size:13px; }
+ .contact-download-icon { width:32px;height:32px;flex-basis:32px;font-size:25px; }
+}
+@media(min-width:701px) and (max-width:950px) {
+ .contact-layout { gap:28px; }
+ .contact-card { padding:34px; }
+ .contact-email-value { font-size:17px; }
+}

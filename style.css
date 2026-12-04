@@ -3160,3 +3160,28 @@ a, button {
     font-size:clamp(8px,2.45vw,11px) !important;
   }
 }
+
+
+/* Reference-image fidelity: preserve every Contact Info element and match the three action badges. */
+.contact-actions { display:flex !important; align-items:center !important; gap:clamp(10px,1.35vw,20px) !important; }
+.contact-actions .contact-action {
+ display:flex !important; align-items:center !important; justify-content:center !important;
+ width:clamp(42px,3.35vw,52px) !important; height:clamp(42px,3.35vw,52px) !important;
+ flex:0 0 clamp(42px,3.35vw,52px) !important; padding:0 !important;
+ border:1px solid rgba(255,255,255,.18) !important;
+ box-shadow:0 3px 7px rgba(0,0,0,.35),inset 0 1px 2px rgba(255,255,255,.28) !important;
+}
+.contact-actions .whatsapp-action { border-radius:50% !important; background:linear-gradient(145deg,#39d879 0%,#079447 100%) !important; color:#fff !important; }
+.contact-actions .whatsapp-action svg,.contact-actions .whatsapp-action svg path { fill:#fff !important; }
+.contact-actions .whatsapp-action svg { width:78% !important; height:78% !important; }
+.contact-actions .phone-action { border-radius:50% !important; background:linear-gradient(145deg,#2789ed 0%,#0755bd 100%) !important; color:#fff !important; }
+.contact-actions .phone-action svg,.contact-actions .phone-action svg path { fill:#fff !important; }
+.contact-actions .phone-action svg { width:58% !important; height:58% !important; }
+.contact-actions .sms-action { border-radius:9px !important; background:linear-gradient(145deg,#fff 0%,#e7edf5 100%) !important; color:#26364d !important; }
+.contact-actions .sms-action svg path { fill:#fff !important; }
+.contact-actions .sms-action svg circle { fill:#26364d !important; }
+.contact-actions .sms-action svg { width:88% !important; height:88% !important; }
+@media (max-width:700px) {
+ .contact-actions { gap:clamp(7px,2vw,11px) !important; }
+ .contact-actions .contact-action { width:clamp(26px,8vw,34px) !important; height:clamp(26px,8vw,34px) !important; flex-basis:clamp(26px,8vw,34px) !important; }
+}

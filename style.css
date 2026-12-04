@@ -3247,3 +3247,14 @@ a, button {
   border-radius:0 !important;
   box-shadow:none !important;
 }
+
+
+/* BASE-preserving adjustment: remove only the surrounding Contact Info frame shape. */
+.contact-card {
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+@media (max-width:700px) {
+  .contact-card { border-radius:0 !important; }
+}

@@ -3132,13 +3132,31 @@ a, button {
 
 
 
-/* Flatten the Contact Info panel: remove the surrounding square/card treatment. */
+/* Match the supplied Contact Info reference: rounded navy panel and clean two-column layout. */
 .contact-landscape {
   background:#18263b !important;
 }
 .contact-card {
-  border:0 !important;
-  border-radius:0 !important;
-  background:transparent !important;
-  box-shadow:none !important;
+  border:2px solid #253b59 !important;
+  border-radius:25px !important;
+  background:linear-gradient(135deg,#1b2a40 0%,#172438 100%) !important;
+  box-shadow:0 10px 24px rgba(0,0,0,.38),inset 0 1px 8px rgba(255,255,255,.025) !important;
+}
+.contact-note {
+  border-top:0 !important;
+  padding-top:clamp(15px,2.7vw,40px) !important;
+}
+.contact-phone-line { flex-wrap:nowrap !important; }
+.contact-phone-line a {
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+}
+@media (max-width:700px) {
+  .contact-card { border-radius:15px !important; }
+  .contact-email-value,
+  .contact-phone-line a {
+    white-space:nowrap !important;
+    overflow-wrap:normal !important;
+    font-size:clamp(8px,2.45vw,11px) !important;
+  }
 }

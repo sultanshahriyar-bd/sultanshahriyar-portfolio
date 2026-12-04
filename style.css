@@ -3263,3 +3263,24 @@ a, button {
 /* Permanently suppress the removed professional-excellence tagline if present in cached markup. */
 .excellence-tagline,
 .about .section-heading .excellence-tagline { display: none !important; }
+
+
+/* Show the professional excellence tagline above Explore More. */
+.about .section-heading .excellence-tagline {
+  display: block !important;
+  margin: 0 auto 12px !important;
+  color: var(--gold) !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: clamp(12px, 1.25vw, 15px) !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.35 !important;
+  text-align: center !important;
+}
+@media (max-width: 600px) {
+  .about .section-heading .excellence-tagline {
+    font-size: 10px !important;
+    letter-spacing: .08em !important;
+    margin-bottom: 10px !important;
+  }
+}

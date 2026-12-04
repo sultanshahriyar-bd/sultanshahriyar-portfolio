@@ -2448,3 +2448,32 @@ a, button {
   box-shadow: 0 0 0 9px rgba(201,164,95,.22) !important;
   filter: none !important;
 }
+
+
+/* Contact icons: retain gold circular outlines and make the inner marks navy blue. */
+.contact-email-value svg {
+  box-sizing: content-box !important;
+  width: 15px !important;
+  height: 15px !important;
+  flex: 0 0 15px !important;
+  padding: 5px !important;
+  border: 1px solid rgba(201,164,95,.85) !important;
+  border-radius: 50% !important;
+  fill: var(--navy) !important;
+}
+.contact-email-value svg path {
+  fill: var(--navy) !important;
+}
+.contact-social-icon, .contact-action {
+  border: 1px solid rgba(201,164,95,.85) !important;
+  color: var(--navy) !important;
+  background: rgba(201,164,95,.08) !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  fill: var(--navy) !important;
+}
+.contact-social-icon.facebook-icon svg,
+.contact-action.whatsapp-action svg,
+.contact-action.phone-action svg {
+  fill: var(--navy) !important;
+}

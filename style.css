@@ -2248,3 +2248,41 @@ a, button {
     font-size: 6.8px !important;
   }
 }
+
+
+/* Clickable LinkedIn brand mark in the Contact section. */
+.contact-linkedin {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+}
+.linkedin-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--gold-light);
+  border: 1px solid rgba(201,164,95,.65);
+  border-radius: 5px;
+  background: rgba(201,164,95,.08);
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.linkedin-icon-link svg {
+  display: block;
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+.linkedin-icon-link:hover,
+.linkedin-icon-link:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+  box-shadow: 0 0 0 5px rgba(201,164,95,.16);
+  outline: none;
+}
+.linkedin-icon-link:active {
+  transform: scale(.9);
+  box-shadow: 0 0 0 9px rgba(201,164,95,.24);
+}

@@ -3307,35 +3307,3 @@ a, button {
   }
 }
 
- 
-/* Trial tagline: centered in the open space above Explore More. */
-.about .professional-tagline {
-  margin: 0;
-  color: #080808;
-  font-size: 11.5px;
-  font-weight: 900;
-  line-height: 1.25;
-  letter-spacing: .45px;
-  text-align: center;
-}
-@media (min-width: 801px) {
-  .about .professional-tagline {
-    position: absolute;
-    top: 0.12in;
-    left: 50%;
-    width: max-content;
-    max-width: calc(100vw - 32px);
-    transform: translateX(-50%);
-    font-size: clamp(14px, 1.15vw, 16px);
-    z-index: 3;
-  }
-  .about .section-heading .explore-cue {
-    top: 0.48in !important;
-  }
-}
-@media (max-width: 800px) {
-  .about .professional-tagline {
-    margin: 0 auto 8px;
-    font-size: 11.5px;
-  }
-}

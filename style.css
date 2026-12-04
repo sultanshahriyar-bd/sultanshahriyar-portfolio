@@ -3130,12 +3130,12 @@ a, button {
 }
 
 
-/* Restore Contact Info section background and outer border to the previous design. */
+/* Keep the Contact Info background and shadow, but remove the outer border on all sides. */
 .contact-landscape {
   background:#18263b !important;
 }
 .contact-card {
-  border:2px solid #253b59 !important;
+  border:0 !important;
   background:linear-gradient(135deg, #1b2a40 0%, #172438 100%) !important;
   box-shadow:0 10px 24px rgba(0,0,0,.38), inset 0 1px 8px rgba(255,255,255,.025) !important;
 }

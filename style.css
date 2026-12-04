@@ -2628,3 +2628,59 @@ a, button {
 .contact-social-icon:hover, .contact-action:hover,
 .contact-social-icon:focus-visible, .contact-action:focus-visible,
 .contact-social-icon:active, .contact-action:active { filter: brightness(1.08); }
+
+
+/* Restore the original rounded-square navy-and-gold contact logo design. */
+.contact-social-icon,
+.contact-action {
+  width: 42px !important;
+  height: 42px !important;
+  flex: 0 0 42px !important;
+  box-sizing: border-box !important;
+  border: 1px solid rgba(201,164,95,.85) !important;
+  border-radius: 10px !important;
+  background: #0b1d31 !important;
+  color: #d8b875 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+.contact-social-icon svg,
+.contact-action svg {
+  width: 21px !important;
+  height: 21px !important;
+  fill: #d8b875 !important;
+}
+.contact-social-icon svg path,
+.contact-action svg path {
+  fill: #d8b875 !important;
+}
+.contact-email-value svg {
+  width: 21px !important;
+  height: 21px !important;
+  flex: 0 0 21px !important;
+  box-sizing: content-box !important;
+  padding: 5px !important;
+  border: 1px solid rgba(201,164,95,.85) !important;
+  border-radius: 10px !important;
+  background: #0b1d31 !important;
+  fill: #d8b875 !important;
+}
+.contact-email-value svg path {
+  fill: #d8b875 !important;
+}
+.contact-socials,
+.contact-actions { gap: 13px !important; }
+.contact-social-icon:hover,
+.contact-action:hover,
+.contact-social-icon:focus-visible,
+.contact-action:focus-visible {
+  background: #0b1d31 !important;
+  color: #d8b875 !important;
+  box-shadow: 0 0 0 4px rgba(201,164,95,.18) !important;
+  filter: none !important;
+}
+.contact-social-icon:active,
+.contact-action:active {
+  background: #0b1d31 !important;
+  color: #d8b875 !important;
+}

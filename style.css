@@ -3284,3 +3284,39 @@ a, button {
     margin-bottom: 10px !important;
   }
 }
+
+
+/* Position the bold black tagline beside Explore More on desktop, above it on mobile. */
+.about .section-heading .excellence-tagline {
+  display: block !important;
+  color: #000000 !important;
+  font-weight: 800 !important;
+  text-align: left !important;
+}
+@media (min-width: 801px) {
+  .about .section-heading .excellence-tagline {
+    position: absolute !important;
+    top: 0.2in !important;
+    left: calc(50% - 330px) !important;
+    width: 260px !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+}
+@media (max-width: 800px) {
+  .about .section-heading .excellence-tagline {
+    position: static !important;
+    width: 100% !important;
+    margin: 0 0 10px !important;
+    transform: none !important;
+    text-align: left !important;
+  }
+  .about .section-heading .explore-cue {
+    position: relative !important;
+    left: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+}

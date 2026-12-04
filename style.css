@@ -3258,3 +3258,8 @@ a, button {
 @media (max-width:700px) {
   .contact-card { border-radius:0 !important; }
 }
+
+
+/* Permanently suppress the removed professional-excellence tagline if present in cached markup. */
+.excellence-tagline,
+.about .section-heading .excellence-tagline { display: none !important; }

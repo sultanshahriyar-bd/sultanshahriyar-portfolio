@@ -3130,12 +3130,15 @@ a, button {
 }
 
 
-/* Keep the Contact Info background and shadow, but remove the outer border on all sides. */
+
+
+/* Flatten the Contact Info panel: remove the surrounding square/card treatment. */
 .contact-landscape {
   background:#18263b !important;
 }
 .contact-card {
   border:0 !important;
-  background:linear-gradient(135deg, #1b2a40 0%, #172438 100%) !important;
-  box-shadow:0 10px 24px rgba(0,0,0,.38), inset 0 1px 8px rgba(255,255,255,.025) !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
 }

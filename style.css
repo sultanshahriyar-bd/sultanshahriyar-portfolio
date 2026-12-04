@@ -2759,3 +2759,230 @@ a, button {
  .contact-card { padding:34px; }
  .contact-email-value { font-size:17px; }
 }
+
+
+/* FINAL CONTACT REFERENCE MATCH — preserve landscape composition at every width */
+.contact-landscape {
+  padding: 16px 1.2% !important;
+  background: #18263b !important;
+}
+.contact-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: clamp(22px, 6.2vw, 92px) clamp(20px, 6.3vw, 96px) clamp(18px, 4.5vw, 64px) !important;
+  border: 2px solid #253b59 !important;
+  border-radius: 25px !important;
+  background: linear-gradient(135deg, #1b2a40 0%, #172438 100%) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.38), inset 0 1px 8px rgba(255,255,255,.025) !important;
+  color: #f7f7fa !important;
+}
+.contact-heading h2 {
+  margin: 0 !important;
+  color: #fbfbfd !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: clamp(34px, 7.2vw, 112px) !important;
+  font-weight: 800 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -1.5px !important;
+  text-shadow: 0 2px 3px rgba(0,0,0,.22) !important;
+}
+.contact-heading-rule { display:none !important; }
+.contact-layout {
+  display: grid !important;
+  grid-template-columns: 1.15fr .85fr !important;
+  align-items: start !important;
+  gap: clamp(14px, 4.8vw, 74px) !important;
+  padding: clamp(30px, 6vw, 92px) 0 clamp(24px, 4.5vw, 68px) !important;
+}
+.contact-column {
+  display:flex !important;
+  flex-direction:column !important;
+  gap: clamp(28px, 5.6vw, 82px) !important;
+  min-width:0 !important;
+}
+.contact-info-item {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  gap: clamp(10px, 1.9vw, 24px) !important;
+  min-width:0 !important;
+}
+.contact-info-item > span {
+  color:#c98770 !important;
+  font-family:Arial, Helvetica, sans-serif !important;
+  font-size:clamp(16px, 3.25vw, 48px) !important;
+  font-weight:800 !important;
+  line-height:1.05 !important;
+  letter-spacing:0 !important;
+}
+.contact-email-value,
+.contact-phone-line a,
+.contact-location-line {
+  display:flex !important;
+  align-items:center !important;
+  gap:clamp(8px, 1.7vw, 24px) !important;
+  min-width:0 !important;
+  color:#f4f4f7 !important;
+  font-family:Arial, Helvetica, sans-serif !important;
+  font-size:clamp(11px, 2.55vw, 38px) !important;
+  font-weight:400 !important;
+  line-height:1.28 !important;
+  text-decoration:none !important;
+  overflow-wrap:anywhere !important;
+}
+.contact-email-value svg {
+  display:block !important;
+  width:clamp(32px, 5.2vw, 78px) !important;
+  height:clamp(32px, 5.2vw, 78px) !important;
+  flex:0 0 clamp(32px, 5.2vw, 78px) !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+}
+.contact-email-value svg path:nth-child(1) { fill:#4285F4 !important; }
+.contact-email-value svg path:nth-child(2) { fill:#34A853 !important; }
+.contact-email-value svg path:nth-child(3) { fill:#EA4335 !important; }
+.contact-email-value svg path:nth-child(4) { fill:#FBBC04 !important; }
+.contact-socials,
+.contact-actions {
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:clamp(10px, 2.9vw, 42px) !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+.contact-social-icon,
+.contact-action,
+.contact-social-icon.linkedin-icon-link.brand-linkedin {
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:clamp(34px, 5vw, 76px) !important;
+  height:clamp(34px, 5vw, 76px) !important;
+  flex:0 0 clamp(34px, 5vw, 76px) !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:7px !important;
+  background:#0877a9 !important;
+  color:#fff !important;
+  box-shadow:none !important;
+  filter:none !important;
+}
+.contact-social-icon svg,
+.contact-action svg {
+  display:block !important;
+  width:68% !important;
+  height:68% !important;
+  fill:currentColor !important;
+}
+.contact-social-icon svg path,
+.contact-social-icon svg circle,
+.contact-action svg path { fill:currentColor !important; }
+.contact-social-icon.facebook-icon { background:#1877f2 !important; color:#fff !important; }
+.contact-phone-line {
+  display:flex !important;
+  align-items:center !important;
+  flex-wrap:nowrap !important;
+  gap:clamp(8px, 1.7vw, 24px) !important;
+  min-width:0 !important;
+}
+.contact-phone-symbol {
+  display:block !important;
+  width:clamp(34px, 5vw, 76px) !important;
+  height:clamp(34px, 5vw, 76px) !important;
+  flex:0 0 clamp(34px, 5vw, 76px) !important;
+  fill:#d9ae86 !important;
+}
+.contact-actions { margin-left:clamp(42px, 6.7vw, 100px) !important; }
+.contact-action.whatsapp-action {
+  border-radius:50% !important;
+  background:#20a65a !important;
+  color:#fff !important;
+}
+.contact-action.phone-action {
+  border-radius:50% !important;
+  background:#1976d2 !important;
+  color:#fff !important;
+}
+.contact-action.sms-action {
+  border-radius:8px !important;
+  background:#edf1f7 !important;
+  color:#26364d !important;
+}
+.contact-location-line { gap:clamp(8px, 1.7vw, 24px) !important; }
+.contact-location-line svg {
+  display:block !important;
+  width:clamp(34px, 5vw, 76px) !important;
+  height:clamp(34px, 5vw, 76px) !important;
+  flex:0 0 clamp(34px, 5vw, 76px) !important;
+  fill:#e92735 !important;
+}
+.contact-note {
+  position:relative !important;
+  display:block !important;
+  margin:0 !important;
+  padding:clamp(15px, 2.7vw, 40px) 0 0 !important;
+  border-top:2px solid rgba(207,177,121,.38) !important;
+  color:#f0f0f3 !important;
+  font-family:Arial, Helvetica, sans-serif !important;
+  font-size:clamp(10px, 2.05vw, 30px) !important;
+  font-weight:400 !important;
+  line-height:1.35 !important;
+  text-align:center !important;
+}
+.contact-download-icon { display:none !important; }
+.contact-note a { position:absolute !important; inset:0 !important; }
+.contact-landscape a:focus-visible { outline:2px solid #c98770 !important; outline-offset:3px !important; }
+
+/* Keep the exact two-column, horizontal reference layout even on phones. */
+@media (max-width:700px) {
+  .contact-landscape { padding:8px 1.5% !important; }
+  .contact-card { padding:20px 4.5% 17px !important; border-radius:15px !important; }
+  .contact-heading h2 { font-size:clamp(30px, 8.6vw, 42px) !important; letter-spacing:-.7px !important; }
+  .contact-layout {
+    grid-template-columns:1.12fr .88fr !important;
+    gap:9px !important;
+    padding:22px 0 18px !important;
+  }
+  .contact-column { gap:24px !important; }
+  .contact-info-item { gap:8px !important; }
+  .contact-info-item > span { font-size:clamp(12px, 3.6vw, 17px) !important; }
+  .contact-email-value,
+  .contact-phone-line a,
+  .contact-location-line {
+    gap:6px !important;
+    font-size:clamp(9px, 2.75vw, 12px) !important;
+    line-height:1.2 !important;
+  }
+  .contact-email-value svg,
+  .contact-phone-symbol,
+  .contact-location-line svg {
+    width:clamp(25px, 7.2vw, 34px) !important;
+    height:clamp(25px, 7.2vw, 34px) !important;
+    flex-basis:clamp(25px, 7.2vw, 34px) !important;
+  }
+  .contact-socials,
+  .contact-actions { gap:clamp(7px, 2.5vw, 11px) !important; }
+  .contact-social-icon,
+  .contact-action,
+  .contact-social-icon.linkedin-icon-link.brand-linkedin {
+    width:clamp(26px, 8vw, 34px) !important;
+    height:clamp(26px, 8vw, 34px) !important;
+    flex-basis:clamp(26px, 8vw, 34px) !important;
+    border-radius:5px !important;
+  }
+  .contact-action.whatsapp-action,
+  .contact-action.phone-action { border-radius:50% !important; }
+  .contact-actions { margin-left:clamp(30px, 9vw, 42px) !important; }
+  .contact-note {
+    padding-top:12px !important;
+    font-size:clamp(8px, 2.25vw, 10px) !important;
+    line-height:1.25 !important;
+  }
+}

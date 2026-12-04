@@ -3258,3 +3258,30 @@ a, button {
 @media (max-width:700px) {
   .contact-card { border-radius:0 !important; }
 }
+
+
+/* Tagline placed immediately above the Explore More cue in the profile section. */
+.about .section-heading .excellence-tagline {
+  margin: 0;
+  color: var(--gold);
+  font: 700 clamp(9px, 1vw, 12px)/1.3 Manrope, sans-serif;
+  letter-spacing: 1.25px;
+  text-align: center;
+}
+@media (min-width: 801px) {
+  .about .section-heading .excellence-tagline {
+    position: absolute;
+    top: 0.02in;
+    left: 50%;
+    width: max-content;
+    max-width: 94vw;
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 800px) {
+  .about .section-heading .excellence-tagline {
+    margin: 0 auto 7px;
+    font-size: 9px;
+    letter-spacing: .8px;
+  }
+}

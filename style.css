@@ -3060,3 +3060,13 @@ a, button {
     font-size:clamp(11px, 2.2vw, 32px) !important;
   }
 }
+
+
+/* Enlarge only the white “in” lettering inside the LinkedIn logo on desktop. */
+@media (min-width:701px) {
+  .contact-social-icon.linkedin-icon-link svg path {
+    transform:scale(1.28);
+    transform-box:fill-box;
+    transform-origin:center;
+  }
+}

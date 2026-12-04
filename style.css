@@ -2574,3 +2574,34 @@ a, button {
   transform: scale(.9) !important;
   box-shadow: 0 0 0 9px rgba(201,164,95,.24) !important;
 }
+
+
+/* Restore every contact logo to the original compact, left-aligned position. */
+.contact-socials, .contact-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+.contact-social-icon, .contact-action {
+  width: 34px !important;
+  height: 34px !important;
+  flex: 0 0 34px !important;
+  border-radius: 8px !important;
+}
+.contact-social-icon svg, .contact-action svg {
+  width: 17px !important;
+  height: 17px !important;
+}
+.contact-social-icon.linkedin-icon-link.brand-linkedin {
+  width: 34px !important;
+  height: 34px !important;
+  flex: 0 0 34px !important;
+}
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg {
+  width: 17px !important;
+  height: 17px !important;
+}

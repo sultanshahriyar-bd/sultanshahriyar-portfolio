@@ -3285,3 +3285,47 @@ a, button {
     letter-spacing: .8px;
   }
 }
+
+
+/* Ensure the professional-excellence tagline is visible on desktop and mobile. */
+.about { position: relative !important; }
+.about .section-heading .excellence-tagline {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: var(--gold) !important;
+  font-family: Manrope, sans-serif !important;
+  font-size: clamp(9px, 1vw, 12px) !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  letter-spacing: 1.1px !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  z-index: 20 !important;
+  pointer-events: none !important;
+}
+@media (min-width: 801px) {
+  .about .section-heading { position: static !important; }
+  .about .section-heading .excellence-tagline {
+    position: absolute !important;
+    top: 0.035in !important;
+    left: 50% !important;
+    width: max-content !important;
+    max-width: 94vw !important;
+    margin: 0 !important;
+    transform: translateX(-50%) !important;
+  }
+  .about .section-heading .explore-cue { top: 0.2in !important; }
+}
+@media (max-width: 800px) {
+  .about .section-heading .excellence-tagline {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto 8px !important;
+    transform: none !important;
+    font-size: 9px !important;
+    letter-spacing: .7px !important;
+  }
+}

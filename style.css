@@ -2371,3 +2371,22 @@ a, button {
   height: 14px;
   fill: var(--gold-light);
 }
+
+
+.contact-email-value {
+  color: #e5ebef !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.contact-email-value:hover,
+.contact-email-value:focus-visible {
+  color: var(--gold-light) !important;
+  outline: none;
+}
+.contact-email-value:active { transform: scale(.98); }
+.contact-email-value svg {
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+}

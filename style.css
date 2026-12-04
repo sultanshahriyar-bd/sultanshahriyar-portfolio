@@ -3365,3 +3365,21 @@ a, button {
     transform: none !important;
   }
 }
+
+
+/* Requested tagline alignment: centered on mobile, left-aligned on one line on desktop. */
+@media (min-width: 801px) {
+  .about .section-heading .excellence-tagline {
+    width: max-content !important;
+    max-width: none !important;
+    white-space: nowrap !important;
+    text-align: left !important;
+  }
+}
+@media (max-width: 800px) {
+  .about .section-heading .excellence-tagline {
+    width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+}

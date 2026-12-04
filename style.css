@@ -2986,3 +2986,10 @@ a, button {
     line-height:1.25 !important;
   }
 }
+
+
+/* LinkedIn logo: keep the blue square, make the “in” letters white. */
+.contact-social-icon.linkedin-icon-link.brand-linkedin { background:#0877a9 !important; }
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg { fill:#fff !important; color:#fff !important; }
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg circle,
+.contact-social-icon.linkedin-icon-link.brand-linkedin svg path { fill:#fff !important; }

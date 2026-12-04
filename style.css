@@ -3205,3 +3205,26 @@ a, button {
   .contact-social-icon.linkedin-icon-link.brand-linkedin svg,
   .contact-social-icon.facebook-icon.brand-facebook svg { width:88% !important; height:88% !important; }
 }
+
+
+/* Exact custom artwork for WhatsApp, call and message action icons. */
+.contact-actions .whatsapp-action,
+.contact-actions .phone-action,
+.contact-actions .sms-action { padding:0 !important; overflow:visible !important; }
+.contact-actions .whatsapp-action,
+.contact-actions .phone-action,
+.contact-actions .sms-action { background:transparent !important; }
+.contact-actions .whatsapp-action svg,
+.contact-actions .phone-action svg,
+.contact-actions .sms-action svg {
+ display:block !important; width:100% !important; height:100% !important; overflow:visible !important;
+}
+.contact-actions .whatsapp-action svg polyline,
+.contact-actions .phone-action svg polyline {
+ fill:none !important; stroke:#fff !important; stroke-linecap:round !important; stroke-linejoin:round !important;
+}
+.contact-actions .whatsapp-action svg circle { fill:#20b85a !important; stroke:#fff !important; }
+.contact-actions .whatsapp-action svg path { fill:#20b85a !important; stroke:#fff !important; }
+.contact-actions .phone-action svg circle { fill:#1676dc !important; }
+.contact-actions .sms-action svg path { fill:#f7f9fc !important; stroke:none !important; }
+.contact-actions .sms-action svg circle { fill:#26364d !important; }

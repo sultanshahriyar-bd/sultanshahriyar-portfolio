@@ -3388,10 +3388,10 @@ a, button {
 
 
 
-/* Requested refinement: raise tagline by 0.2in, enlarge 1.5x, bold black. */
+/* Requested refinement: raise tagline by 0.1in, enlarge 1.5x, bold black. */
 .about .section-heading .excellence-tagline {
   position: relative !important;
-  top: -0.2in !important;
+  top: -0.1in !important;
   color: #000000 !important;
   background: none !important;
   -webkit-background-clip: initial !important;

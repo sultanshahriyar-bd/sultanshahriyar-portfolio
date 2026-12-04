@@ -3228,3 +3228,22 @@ a, button {
 .contact-actions .phone-action svg circle { fill:#1676dc !important; }
 .contact-actions .sms-action svg path { fill:#f7f9fc !important; stroke:none !important; }
 .contact-actions .sms-action svg circle { fill:#26364d !important; }
+
+
+/* Render the exact icon crops taken from the user's reference image. */
+.contact-actions .contact-action {
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  padding:0 !important;
+  overflow:visible !important;
+}
+.contact-actions .contact-action img {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}

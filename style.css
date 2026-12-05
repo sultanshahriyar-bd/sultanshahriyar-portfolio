@@ -3424,3 +3424,15 @@ a, button {
   font-size: 1.5em !important;
   line-height: 1.25 !important;
 }
+
+/* Match the requested 1.5x size against each viewport's previous tagline size. */
+@media screen and (min-width: 801px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(18px, 1.875vw, 22.5px) !important;
+  }
+}
+@media screen and (max-width: 800px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(15px, 4.2vw, 19.5px) !important;
+  }
+}

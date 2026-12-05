@@ -3436,3 +3436,16 @@ a, button {
     font-size: clamp(15px, 4.2vw, 19.5px) !important;
   }
 }
+
+
+/* Restore the tagline to its previous size while keeping the requested two-line layout. */
+@media screen and (min-width: 801px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(12px, 1.25vw, 15px) !important;
+  }
+}
+@media screen and (max-width: 800px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(10px, 2.8vw, 13px) !important;
+  }
+}

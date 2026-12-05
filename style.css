@@ -3467,3 +3467,23 @@ a, button {
     transform: none !important;
   }
 }
+
+
+/* Keep the tagline on one line in both desktop and mobile layouts. */
+@media screen and (min-width: 801px) {
+  .about.section .section-heading > p.excellence-tagline {
+    white-space: nowrap !important;
+    width: max-content !important;
+    max-width: none !important;
+    text-align: left !important;
+  }
+}
+@media screen and (max-width: 800px) {
+  .about.section .section-heading > p.excellence-tagline {
+    white-space: nowrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    font-size: clamp(9px, 2.6vw, 12px) !important;
+  }
+}

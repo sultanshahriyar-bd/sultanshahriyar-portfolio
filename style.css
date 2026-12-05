@@ -3487,3 +3487,20 @@ a, button {
     font-size: clamp(9px, 2.6vw, 12px) !important;
   }
 }
+
+/* Slightly enlarge the tagline while keeping it on one line on every screen. */
+@media screen and (min-width: 801px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(14px, 1.45vw, 17px) !important;
+    white-space: nowrap !important;
+  }
+}
+@media screen and (max-width: 800px) {
+  .about.section .section-heading > p.excellence-tagline {
+    font-size: clamp(10px, 3vw, 13.5px) !important;
+    white-space: nowrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+  }
+}

@@ -3383,3 +3383,23 @@ a, button {
     text-align: center !important;
   }
 }
+
+
+/* Final mobile-only alignment correction: center the tagline directly above Explore More. */
+@media screen and (max-width: 800px) {
+  .about.section .section-heading > p.excellence-tagline {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto 10px !important;
+    padding: 0 !important;
+    text-align: center !important;
+    text-indent: 0 !important;
+    white-space: normal !important;
+    transform: none !important;
+    color: #000000 !important;
+    font-weight: 800 !important;
+  }
+}

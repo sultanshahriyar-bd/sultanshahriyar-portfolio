@@ -3417,3 +3417,10 @@ a, button {
     margin: 0 !important;
   }
 }
+
+
+/* Enlarge the professional tagline by 1.5x and show it on two lines. */
+.about.section .section-heading > p.excellence-tagline {
+  font-size: 1.5em !important;
+  line-height: 1.25 !important;
+}

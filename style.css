@@ -3403,3 +3403,17 @@ a, button {
     font-weight: 800 !important;
   }
 }
+
+
+/* Desktop correction: keep the tagline left-aligned with clear space before centered Explore More. */
+@media screen and (min-width: 801px) {
+  .about.section .section-heading > p.excellence-tagline {
+    left: 4vw !important;
+    right: auto !important;
+    width: max-content !important;
+    max-width: 40vw !important;
+    white-space: nowrap !important;
+    text-align: left !important;
+    margin: 0 !important;
+  }
+}
